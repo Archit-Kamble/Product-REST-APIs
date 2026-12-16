@@ -1,4 +1,5 @@
 # Product-REST-APIs (Spring Boot)
+![CI](https://github.com/Archit-Kamble/Product-REST-APIs/actions/workflows/ci.yml/badge.svg)
 
 A small learning project to practise layered REST API design in Java with Spring Boot.
 
